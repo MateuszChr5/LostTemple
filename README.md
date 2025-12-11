@@ -1,5 +1,4 @@
-# LostTemple
-# Design: Temple Ruins Game (1st Person)
+# LostTemple - Design: Temple Ruins Game (1st Person)
 
 Mechanics and Gameplay:
 
